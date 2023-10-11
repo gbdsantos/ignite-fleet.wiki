@@ -24,7 +24,7 @@ npx expo install @react-native-google-signin/google-signin
 npm install realm
 npm install @realm/react
 
-# Install Expo SVG to able use phosphor-icons
-npx expo install react-native-svg
+# phosphor-react-native
+npx expo install react-native-svg # Install Expo SVG to able use phosphor-icons
 npm install --save phosphor-react-native
 ```
