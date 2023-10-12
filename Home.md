@@ -28,6 +28,9 @@ npm install @realm/react
 npx expo install react-native-svg # Install Expo SVG to able use phosphor-icons
 npm install --save phosphor-react-native
 
-# Expo Image
+# Install Expo Image
 npx expo install expo-image
+
+# Install react-navigation
+npm install @react-navigation/native
 ```
